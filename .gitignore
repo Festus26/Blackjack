@@ -1,0 +1,13 @@
+# Ignore everything
+*
+
+# But include .c files
+!*.c
+
+# Include essential files
+!.gitignore
+!README.md
+!LICENSE
+
+# Don't ignore directories
+!*/
